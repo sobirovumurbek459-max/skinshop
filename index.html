@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minecraft Skin Marketplace</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Salom! Minecraft Skin Marketplace</h1>
+
+<!-- Skin upload -->
+<div>
+    <h2>Skin yuklash</h2>
+    <input type="text" id="skinName" placeholder="Skin nomi">
+    <input type="text" id="skinDesc" placeholder="Skin tavsifi">
+    <input type="number" id="skinPrice" placeholder="Narxi (0 = tekin)">
+    <input type="file" id="skinFile">
+    <button onclick="uploadSkinHandler()">Yuklash</button>
+</div>
+
+<!-- Marketplace -->
+<div>
+    <h2>Marketplace</h2>
+    <div id="marketplace"></div>
+</div>
+
+<!-- Loot Box -->
+<div>
+    <h2>Skin Box</h2>
+    <button onclick="buyBox()">Box sotib olish</button>
+    <div id="boxResult"></div>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

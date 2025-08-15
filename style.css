@@ -1,0 +1,72 @@
+/* Umumiy sahifa */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+/* Sarlavhalar */
+h1, h2 {
+    color: #222;
+}
+
+/* Divlar, bo‘limlar */
+div {
+    margin-bottom: 20px;
+    padding: 10px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Inputlar va tugmalar */
+input[type=text], input[type=number], input[type=file] {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+button {
+    padding: 10px 15px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+/* Marketplace skins */
+#marketplace div, #skinsList div, #usersList div, #boxList div {
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#marketplace img, #boxResult img {
+    border-radius: 5px;
+}
+
+/* Loot box natija */
+#boxResult {
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #e3f2fd;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+}
